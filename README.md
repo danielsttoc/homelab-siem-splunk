@@ -25,6 +25,8 @@ This project helped me practise basic SIEM workflows including log collection, s
 
 ## Screenshots
 
+<img width="2438" height="929" alt="image" src="https://github.com/user-attachments/assets/be930157-35fb-42bb-9232-4f6eb3522e37" />
+
 
 ## What I Learned
 - How syslog forwarding works
